@@ -61,7 +61,7 @@
   // framing is remembered in localStorage on this browser. To ship a
   // fixed framing to every visitor, replace DEFAULT below.
   var DEFAULT = { x: 14.56, y: 83.27, s: 3.97 };
-  var KEY = "ga-avatar-crop";
+  var KEY = "ga-avatar-crop-v2";
   var box = document.getElementById("avatar");
   var img = document.getElementById("avatar-img");
   if (!box || !img) return;
